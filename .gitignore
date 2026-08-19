@@ -1,0 +1,6 @@
+*.env
+wallet/
+*password*
+export.sql
+*_backup.sql
+.vscode/
